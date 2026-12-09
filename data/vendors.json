@@ -1,0 +1,459 @@
+[
+  {
+    "id": "vanta",
+    "name": "Vanta",
+    "category": "compliance_platform",
+    "official_url": "https://www.vanta.com",
+    "public_pricing_url": "https://www.vanta.com/pricing",
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": "https://www.vanta.com/partners",
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 10,
+    "renewal_uplift_high_pct": 25,
+    "renewal_uplift_notes": "First-year startup or accelerator discounts frequently step down at Year 2 renewal, and adding headcount tiers, Trust Center add-ons, or ISO 27001 can lift Year 2 contract value by 10%–25%+. CPA audit fees are billed separately.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 20,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 7500,
+        "annual_usd_high": 12000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 founder reports (Reddit/HN) and procurement benchmarks for Core single-framework SOC 2 startup tiers; excludes external CPA audit fee."
+      },
+      {
+        "headcount_min": 21,
+        "headcount_max": 50,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 12000,
+        "annual_usd_high": 20000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated market reports for scaling seed/Series A SaaS teams on Vanta Core/Plus; excludes external CPA audit fee."
+      },
+      {
+        "headcount_min": 51,
+        "headcount_max": 100,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 18000,
+        "annual_usd_high": 28000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated procurement and community range for 51–100 employee Growth tiers; excludes external CPA audit fee."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 25000,
+        "annual_usd_high": 40000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated market range for 101–200 employee Scale/Enterprise tiers; varies by custom controls and Trust Center modules."
+      }
+    ]
+  },
+  {
+    "id": "drata",
+    "name": "Drata",
+    "category": "compliance_platform",
+    "official_url": "https://drata.com",
+    "public_pricing_url": "https://drata.com/pricing",
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": "https://drata.com/partners",
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 10,
+    "renewal_uplift_high_pct": 25,
+    "renewal_uplift_notes": "Pricing tracks closely with Vanta; AWS Marketplace Jumpstart references appear near $15k, while negotiated startup deals can land lower in Year 1 before stepping up at renewal or when adding SafeBase Trust Center / multi-framework modules.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 20,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 8000,
+        "annual_usd_high": 15000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated community reports (Reddit/Vendr) and AWS Marketplace starter package references for early-stage single-framework SOC 2; audit billed separately."
+      },
+      {
+        "headcount_min": 21,
+        "headcount_max": 50,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 13000,
+        "annual_usd_high": 22000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 procurement and founder range for 21–50 employee teams; excludes external CPA audit fee."
+      },
+      {
+        "headcount_min": 51,
+        "headcount_max": 100,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 19000,
+        "annual_usd_high": 30000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated mid-market range for 51–100 employee organizations; excludes external CPA audit fee."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 26000,
+        "annual_usd_high": 42000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated scaling SaaS range for 101–200 employees; add-on modules like advanced Trust Center can increase total."
+      }
+    ]
+  },
+  {
+    "id": "sprinto",
+    "name": "Sprinto",
+    "category": "compliance_platform",
+    "official_url": "https://sprinto.com",
+    "public_pricing_url": "https://sprinto.com/pricing/",
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": "https://sprinto.com/partners/",
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 5,
+    "renewal_uplift_high_pct": 15,
+    "renewal_uplift_notes": "Main site omits dollar amounts; AWS Marketplace starter references sit near $7.5k base + ~$2k per framework while procurement medians land closer to $12k–$19k. Partner CPA network keeps total Year 1 spend lean.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 20,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 6500,
+        "annual_usd_high": 11000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated startup quotes and AWS Marketplace baseline references ($7.5k starter + ~$2k framework add-on); external audit billed separately."
+      },
+      {
+        "headcount_min": 21,
+        "headcount_max": 50,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 9500,
+        "annual_usd_high": 15500,
+        "source_type": "community_range",
+        "source_notes": "Aggregated procurement (Vendr median ~$15k across sizes) and founder reports for 21–50 employees; excludes CPA audit."
+      },
+      {
+        "headcount_min": 51,
+        "headcount_max": 100,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 13000,
+        "annual_usd_high": 21000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated market range for 51–100 employee cloud SaaS teams; excludes external CPA audit."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 18000,
+        "annual_usd_high": 28000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated scaling team range for 101–200 employees; excludes external CPA audit."
+      }
+    ]
+  },
+  {
+    "id": "delve",
+    "name": "Delve",
+    "category": "compliance_platform",
+    "official_url": "https://getdelve.com",
+    "public_pricing_url": null,
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": null,
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 10,
+    "renewal_uplift_high_pct": 20,
+    "renewal_uplift_notes": "Primary website is demo-gated; AWS Marketplace Foundation listing references ~$12,000/yr for 1–20 employees. AI workflow tiers and additional frameworks expand contract value; independent CPA audit fees are typically separate.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 20,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 10000,
+        "annual_usd_high": 15000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated founder reports and AWS Marketplace Foundation package reference (~$12k for 1–20 employees); partner CPA audit billed separately."
+      },
+      {
+        "headcount_min": 21,
+        "headcount_max": 50,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 14000,
+        "annual_usd_high": 22000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated community estimates for 21–50 employee teams with AI-assisted evidence automation; excludes external CPA audit."
+      },
+      {
+        "headcount_min": 51,
+        "headcount_max": 100,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 20000,
+        "annual_usd_high": 30000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated market range for 51–100 employee organizations; excludes external CPA audit."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 26000,
+        "annual_usd_high": 40000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated growth-stage range for 101–200 employees; custom quotes vary by framework count."
+      }
+    ]
+  },
+  {
+    "id": "secureframe",
+    "name": "Secureframe",
+    "category": "compliance_platform",
+    "official_url": "https://secureframe.com",
+    "public_pricing_url": "https://secureframe.com/pricing",
+    "pricing_transparency": "partial_starting_price",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": "https://secureframe.com/partners",
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 5,
+    "renewal_uplift_high_pct": 15,
+    "renewal_uplift_notes": "Historically references a Fundamentals entry floor around $7,500/yr while scaling by employee headcount and framework bundles. Community feedback notes somewhat steadier renewal predictability than legacy peers; CPA audit is billed separately.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 20,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 7500,
+        "annual_usd_high": 12000,
+        "source_type": "community_range",
+        "source_notes": "Market baseline anchored near Secureframe's $7,500 Fundamentals reference and founder quotes for <=20 employees; excludes CPA audit."
+      },
+      {
+        "headcount_min": 21,
+        "headcount_max": 50,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 12000,
+        "annual_usd_high": 19000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 buyer range for 21–50 employees; excludes CPA audit."
+      },
+      {
+        "headcount_min": 51,
+        "headcount_max": 100,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 17000,
+        "annual_usd_high": 27000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated buyer range for 51–100 employees; excludes CPA audit."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "soc2_single_framework",
+        "annual_usd_low": 22000,
+        "annual_usd_high": 36000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated buyer range for 101–200 employees; excludes CPA audit."
+      }
+    ]
+  },
+  {
+    "id": "thoropass",
+    "name": "Thoropass",
+    "category": "compliance_platform",
+    "official_url": "https://thoropass.com",
+    "public_pricing_url": "https://thoropass.com/pricing/",
+    "pricing_transparency": "partial_starting_price",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": "https://thoropass.com/partners/",
+    "audit_bundled": true,
+    "renewal_uplift_low_pct": 8,
+    "renewal_uplift_high_pct": 18,
+    "renewal_uplift_notes": "Uniquely bundles its affiliated CPA audit delivery with the compliance platform. AWS Marketplace references start around $14,500/yr combined ($8.7k platform + $5.8k audit), while Vendr procurement medians sit near $25k–$29k/yr depending on headcount and Type II scope.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 20,
+        "scope": "soc2_platform_plus_audit",
+        "annual_usd_low": 14500,
+        "annual_usd_high": 22000,
+        "source_type": "community_range",
+        "source_notes": "AWS Marketplace bundled floor ($8,700 platform + $5,800 audit) up to typical Type II startup contract; includes affiliated audit."
+      },
+      {
+        "headcount_min": 21,
+        "headcount_max": 50,
+        "scope": "soc2_platform_plus_audit",
+        "annual_usd_low": 20000,
+        "annual_usd_high": 30000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated procurement median (~$25k–$29k on Vendr) for bundled platform + affiliated SOC 2 audit."
+      },
+      {
+        "headcount_min": 51,
+        "headcount_max": 100,
+        "scope": "soc2_platform_plus_audit",
+        "annual_usd_low": 28000,
+        "annual_usd_high": 42000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated mid-market bundled contract range for 51–100 employees; includes affiliated audit."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "soc2_platform_plus_audit",
+        "annual_usd_low": 38000,
+        "annual_usd_high": 55000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated enterprise/scaling bundled contract range for 101–200 employees; includes affiliated audit."
+      }
+    ]
+  },
+  {
+    "id": "boutique-cpa",
+    "name": "Boutique / Startup-Focused CPA Firm",
+    "category": "cpa_auditor_tier",
+    "official_url": "https://www.aicpa-cima.com",
+    "public_pricing_url": null,
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": null,
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 0,
+    "renewal_uplift_high_pct": 10,
+    "renewal_uplift_notes": "Independent licensed CPA firms specializing in automation-assisted SaaS audits (e.g., partner-network CPAs). Lowest cost and fastest turnaround; accepted by most SMB and mid-market buyers.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 200,
+        "scope": "soc2_type1",
+        "annual_usd_low": 5000,
+        "annual_usd_high": 12000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 founder and CPA directory ranges for boutique SOC 2 Type I attestation reports."
+      },
+      {
+        "headcount_min": 1,
+        "headcount_max": 200,
+        "scope": "soc2_type2",
+        "annual_usd_low": 10000,
+        "annual_usd_high": 22000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 founder and CPA directory ranges for boutique SOC 2 Type II audits (3–12 month observation window)."
+      }
+    ]
+  },
+  {
+    "id": "midmarket-cpa",
+    "name": "Mid-Market / National Tech CPA Firm",
+    "category": "cpa_auditor_tier",
+    "official_url": "https://www.aicpa-cima.com",
+    "public_pricing_url": null,
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": null,
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 5,
+    "renewal_uplift_high_pct": 12,
+    "renewal_uplift_notes": "Recognized national tech-focused firms (e.g., Schellman, A-LIGN, Coalfire, Johanson, Sensiba). Preferred when Fortune 500 procurement teams scrutinize auditor brand recognition.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 200,
+        "scope": "soc2_type1",
+        "annual_usd_low": 12000,
+        "annual_usd_high": 26000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 market range for mid-market/national CPA SOC 2 Type I reports."
+      },
+      {
+        "headcount_min": 1,
+        "headcount_max": 200,
+        "scope": "soc2_type2",
+        "annual_usd_low": 22000,
+        "annual_usd_high": 45000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 market range for mid-market/national CPA SOC 2 Type II audits."
+      }
+    ]
+  },
+  {
+    "id": "big4-cpa",
+    "name": "Big Four / Top-Tier Global CPA Firm",
+    "category": "cpa_auditor_tier",
+    "official_url": "https://www.aicpa-cima.com",
+    "public_pricing_url": null,
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": null,
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 5,
+    "renewal_uplift_high_pct": 15,
+    "renewal_uplift_notes": "Deloitte, EY, KPMG, PwC, or equivalent global networks. Typically chosen only when regulated financial/healthcare enterprise contracts explicitly mandate a top-tier firm.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 200,
+        "scope": "soc2_type1",
+        "annual_usd_low": 30000,
+        "annual_usd_high": 55000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated enterprise benchmark range for Big Four SOC 2 Type I attestation engagements."
+      },
+      {
+        "headcount_min": 1,
+        "headcount_max": 200,
+        "scope": "soc2_type2",
+        "annual_usd_low": 50000,
+        "annual_usd_high": 95000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated enterprise benchmark range for Big Four SOC 2 Type II engagements (complex enterprise scopes can exceed $150k)."
+      }
+    ]
+  },
+  {
+    "id": "pentest-web-api",
+    "name": "Third-Party Web App / API Penetration Test",
+    "category": "pentest_provider",
+    "official_url": "https://owasp.org",
+    "public_pricing_url": null,
+    "pricing_transparency": "opaque_demo_only",
+    "last_verified_at": "2026-12-09",
+    "partner_program_url": null,
+    "audit_bundled": false,
+    "renewal_uplift_low_pct": 0,
+    "renewal_uplift_high_pct": 10,
+    "renewal_uplift_notes": "Most B2B enterprise buyers and SOC 2 auditors expect an annual third-party manual or hybrid grey-box penetration test plus a remediation retest letter.",
+    "pricing_bands": [
+      {
+        "headcount_min": 1,
+        "headcount_max": 25,
+        "scope": "web_app_standard",
+        "annual_usd_low": 4500,
+        "annual_usd_high": 10000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 pricing for boutique manual/hybrid SaaS web app + API pentest including retest letter."
+      },
+      {
+        "headcount_min": 26,
+        "headcount_max": 100,
+        "scope": "web_app_plus_cloud",
+        "annual_usd_low": 9000,
+        "annual_usd_high": 18000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 pricing for multi-role SaaS web app, API, and cloud configuration review."
+      },
+      {
+        "headcount_min": 101,
+        "headcount_max": 200,
+        "scope": "multi_vector_saas",
+        "annual_usd_low": 15000,
+        "annual_usd_high": 30000,
+        "source_type": "community_range",
+        "source_notes": "Aggregated 2025–2026 pricing for larger SaaS environments covering web apps, APIs, and external/cloud infrastructure."
+      }
+    ]
+  }
+]

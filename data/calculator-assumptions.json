@@ -1,0 +1,37 @@
+{
+  "last_verified_at": "2026-12-09",
+  "source_type": "community_range",
+  "source_notes": "Operational budgeting assumptions aggregated from 2025–2026 B2B SaaS engineering leader reports for SOC 2 readiness, observation windows, and cyber insurance.",
+  "cloud_environment_multiplier": {
+    "single": 1.0,
+    "multi": 1.12,
+    "hybrid": 1.25
+  },
+  "observation_window_audit_multiplier": {
+    "3": 1.0,
+    "6": 1.08,
+    "12": 1.18
+  },
+  "type1_then_type2_bundle_discount": 0.15,
+  "cyber_insurance_annual_usd": {
+    "small_1_25": { "low": 1500, "high": 3500 },
+    "growth_26_100": { "low": 3500, "high": 8500 },
+    "scale_101_200": { "low": 7500, "high": 18000 }
+  },
+  "engineering_hours": {
+    "default_hourly_rate_usd": 125,
+    "with_platform_year1": {
+      "type1": { "low": 40, "high": 80 },
+      "type2": { "low": 65, "high": 130 },
+      "type1_then_type2": { "low": 80, "high": 150 }
+    },
+    "manual_diy_year1": {
+      "type1": { "low": 140, "high": 240 },
+      "type2": { "low": 220, "high": 380 },
+      "type1_then_type2": { "low": 260, "high": 430 }
+    },
+    "year2_maintenance_ratio_with_platform": 0.45,
+    "year2_maintenance_ratio_manual_diy": 0.65,
+    "headcount_scaling_per_50_employees": 0.18
+  }
+}

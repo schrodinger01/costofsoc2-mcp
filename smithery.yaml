@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      benchmarksUrl:
+        type: string
+        default: https://costofsoc2.com/api/benchmarks.json
+        description: Optional custom URL for Cost of SOC 2 live JSON benchmarks.
+  commandFunction: |-
+    (config) => ({
+      command: "node",
+      args: ["dist/index.js"],
+      env: config.benchmarksUrl
+        ? { COSTOFSOC2_BENCHMARKS_URL: config.benchmarksUrl }
+        : {}
+    })

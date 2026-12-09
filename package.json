@@ -1,0 +1,58 @@
+{
+  "name": "costofsoc2-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for deterministic SOC 2 compliance cost estimation, vendor pricing ranges (Vanta, Drata, Delve, Sprinto, Secureframe, Thoropass), and 2-year TCO comparisons powered by Cost of SOC 2 (https://costofsoc2.com).",
+  "homepage": "https://costofsoc2.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/schrodinger01/costofsoc2-mcp.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "costofsoc2-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "data",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "soc2",
+    "soc-2",
+    "compliance",
+    "vanta",
+    "drata",
+    "delve",
+    "sprinto",
+    "thoropass",
+    "secureframe",
+    "pricing",
+    "cost-calculator",
+    "grc",
+    "security-audit"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/index.js",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^3.25.56"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
