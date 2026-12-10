@@ -1,6 +1,6 @@
 {
   "name": "costofsoc2-mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "MCP server for deterministic SOC 2 compliance cost estimation, vendor pricing ranges (Vanta, Drata, Delve, Sprinto, Secureframe, Thoropass), and 2-year TCO comparisons powered by Cost of SOC 2 (https://costofsoc2.com).",
   "homepage": "https://costofsoc2.com",
   "repository": {

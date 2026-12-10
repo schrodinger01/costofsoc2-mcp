@@ -6,21 +6,21 @@
     "official_url": "https://www.vanta.com",
     "public_pricing_url": "https://www.vanta.com/pricing",
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": "https://www.vanta.com/partners",
     "audit_bundled": false,
     "renewal_uplift_low_pct": 10,
     "renewal_uplift_high_pct": 25,
-    "renewal_uplift_notes": "First-year startup or accelerator discounts frequently step down at Year 2 renewal, and adding headcount tiers, Trust Center add-ons, or ISO 27001 can lift Year 2 contract value by 10%–25%+. CPA audit fees are billed separately.",
+    "renewal_uplift_notes": "First-year startup or accelerator discounts frequently step down 10%–25%+ at Year 2 renewal, and per-framework add-ons have been reported rising from $7.5k to $10k/framework. Trustpilot reviews (2026) also cite strict non-cancellation enforcement and an $8,250 auto-renewal access dispute. CPA audit fees are billed separately.",
     "pricing_bands": [
       {
         "headcount_min": 1,
         "headcount_max": 20,
         "scope": "soc2_single_framework",
         "annual_usd_low": 7500,
-        "annual_usd_high": 12000,
+        "annual_usd_high": 15000,
         "source_type": "community_range",
-        "source_notes": "Aggregated 2025–2026 founder reports (Reddit/HN) and procurement benchmarks for Core single-framework SOC 2 startup tiers; excludes external CPA audit fee."
+        "source_notes": "Calibrated 2025–2026 community range: Reddit r/soc2 firsthand quotes start at $10k+ with $15k paid for SOC 2 Type II (software only, excluding audit), while negotiated startup floor hearsay sits around $5k–$7k. Minimum pricing floor applies even for <5-person teams."
       },
       {
         "headcount_min": 21,
@@ -29,7 +29,7 @@
         "annual_usd_low": 12000,
         "annual_usd_high": 20000,
         "source_type": "community_range",
-        "source_notes": "Aggregated market reports for scaling seed/Series A SaaS teams on Vanta Core/Plus; excludes external CPA audit fee."
+        "source_notes": "Aggregated market reports for scaling seed/Series A SaaS teams on Vanta Core/Plus; initial multi-framework quotes frequently exceed $20k/yr and exclude the external CPA audit fee."
       },
       {
         "headcount_min": 51,
@@ -38,7 +38,7 @@
         "annual_usd_low": 18000,
         "annual_usd_high": 28000,
         "source_type": "community_range",
-        "source_notes": "Aggregated procurement and community range for 51–100 employee Growth tiers; excludes external CPA audit fee."
+        "source_notes": "Aggregated procurement and community range for 51–100 employee Growth tiers; excludes external CPA audit fee and paid Trust Center / extra framework add-ons."
       },
       {
         "headcount_min": 101,
@@ -47,7 +47,7 @@
         "annual_usd_low": 25000,
         "annual_usd_high": 40000,
         "source_type": "community_range",
-        "source_notes": "Aggregated market range for 101–200 employee Scale/Enterprise tiers; varies by custom controls and Trust Center modules."
+        "source_notes": "Aggregated market range for 101–200 employee Scale/Enterprise tiers; varies by custom controls, additional frameworks, and Trust Center modules."
       }
     ]
   },
@@ -58,21 +58,21 @@
     "official_url": "https://drata.com",
     "public_pricing_url": "https://drata.com/pricing",
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": "https://drata.com/partners",
     "audit_bundled": false,
     "renewal_uplift_low_pct": 10,
     "renewal_uplift_high_pct": 25,
-    "renewal_uplift_notes": "Pricing tracks closely with Vanta; AWS Marketplace Jumpstart references appear near $15k, while negotiated startup deals can land lower in Year 1 before stepping up at renewal or when adding SafeBase Trust Center / multi-framework modules.",
+    "renewal_uplift_notes": "Single-framework startup quotes can land near $7.5k (hearsay floor $5k–$7k) while AWS Marketplace Jumpstart references sit near $15k. Multi-framework contracts scale steeply — a verified Reddit firsthand report paid $50,000/yr for 3 regulated frameworks (HIPAA + HITRUST + NIST). Buyers also report Year 2 feature unbundling and 10%–25% uplift; CPA audit is billed separately.",
     "pricing_bands": [
       {
         "headcount_min": 1,
         "headcount_max": 20,
         "scope": "soc2_single_framework",
-        "annual_usd_low": 8000,
+        "annual_usd_low": 7500,
         "annual_usd_high": 15000,
         "source_type": "community_range",
-        "source_notes": "Aggregated community reports (Reddit/Vendr) and AWS Marketplace starter package references for early-stage single-framework SOC 2; audit billed separately."
+        "source_notes": "Calibrated from Reddit r/soc2 firsthand quote (~$7,500 for single-framework SOC 2, hearsay floor $5k–$7k) up to AWS Marketplace Jumpstart (~$15k). Minimum startup floor applies even for tiny teams; audit billed separately."
       },
       {
         "headcount_min": 21,
@@ -81,7 +81,7 @@
         "annual_usd_low": 13000,
         "annual_usd_high": 22000,
         "source_type": "community_range",
-        "source_notes": "Aggregated 2025–2026 procurement and founder range for 21–50 employee teams; excludes external CPA audit fee."
+        "source_notes": "Aggregated 2025–2026 procurement and founder range for 21–50 employee single-framework SOC 2 teams; adding HIPAA/HITRUST/NIST or Trust Center modules increases annual spend materially. Excludes CPA audit."
       },
       {
         "headcount_min": 51,
@@ -90,7 +90,7 @@
         "annual_usd_low": 19000,
         "annual_usd_high": 30000,
         "source_type": "community_range",
-        "source_notes": "Aggregated mid-market range for 51–100 employee organizations; excludes external CPA audit fee."
+        "source_notes": "Aggregated mid-market range for 51–100 employee single-framework organizations; multi-framework contracts can reach $50k+/yr. Excludes external CPA audit fee."
       },
       {
         "headcount_min": 101,
@@ -99,7 +99,7 @@
         "annual_usd_low": 26000,
         "annual_usd_high": 42000,
         "source_type": "community_range",
-        "source_notes": "Aggregated scaling SaaS range for 101–200 employees; add-on modules like advanced Trust Center can increase total."
+        "source_notes": "Aggregated scaling SaaS range for 101–200 employees; SafeBase Trust Center and multi-framework packages add significantly to base software cost."
       }
     ]
   },
@@ -110,28 +110,28 @@
     "official_url": "https://sprinto.com",
     "public_pricing_url": "https://sprinto.com/pricing/",
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": "https://sprinto.com/partners/",
     "audit_bundled": false,
-    "renewal_uplift_low_pct": 5,
-    "renewal_uplift_high_pct": 15,
-    "renewal_uplift_notes": "Main site omits dollar amounts; AWS Marketplace starter references sit near $7.5k base + ~$2k per framework while procurement medians land closer to $12k–$19k. Partner CPA network keeps total Year 1 spend lean.",
+    "renewal_uplift_low_pct": 10,
+    "renewal_uplift_high_pct": 30,
+    "renewal_uplift_notes": "Main site omits dollar amounts; Reddit founders qualitatively peg Sprinto near half of negotiated Vanta quotes, and AWS Marketplace starter references sit near $7.5k base + ~$2k per framework. Watch introductory promo cliffs: a verified Trustpilot firsthand report prepaid a $3,000 Year 1 promo (non-refundable pre-onboarding) and faced a $5,000 Year 2 renewal charge attempt (+67%). External CPA audit is billed separately.",
     "pricing_bands": [
       {
         "headcount_min": 1,
         "headcount_max": 20,
         "scope": "soc2_single_framework",
-        "annual_usd_low": 6500,
-        "annual_usd_high": 11000,
+        "annual_usd_low": 5000,
+        "annual_usd_high": 10500,
         "source_type": "community_range",
-        "source_notes": "Aggregated startup quotes and AWS Marketplace baseline references ($7.5k starter + ~$2k framework add-on); external audit billed separately."
+        "source_notes": "Calibrated from Trustpilot firsthand renewal ($5,000 after a $3,000 Year 1 promo) and AWS Marketplace baseline ($7.5k starter + ~$2k framework add-on); Reddit founders cite ~1/2 of negotiated Vanta pricing. Excludes CPA audit."
       },
       {
         "headcount_min": 21,
         "headcount_max": 50,
         "scope": "soc2_single_framework",
-        "annual_usd_low": 9500,
-        "annual_usd_high": 15500,
+        "annual_usd_low": 9000,
+        "annual_usd_high": 15000,
         "source_type": "community_range",
         "source_notes": "Aggregated procurement (Vendr median ~$15k across sizes) and founder reports for 21–50 employees; excludes CPA audit."
       },
@@ -162,7 +162,7 @@
     "official_url": "https://getdelve.com",
     "public_pricing_url": null,
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": null,
     "audit_bundled": false,
     "renewal_uplift_low_pct": 10,
@@ -214,7 +214,7 @@
     "official_url": "https://secureframe.com",
     "public_pricing_url": "https://secureframe.com/pricing",
     "pricing_transparency": "partial_starting_price",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": "https://secureframe.com/partners",
     "audit_bundled": false,
     "renewal_uplift_low_pct": 5,
@@ -266,7 +266,7 @@
     "official_url": "https://thoropass.com",
     "public_pricing_url": "https://thoropass.com/pricing/",
     "pricing_transparency": "partial_starting_price",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": "https://thoropass.com/partners/",
     "audit_bundled": true,
     "renewal_uplift_low_pct": 8,
@@ -318,30 +318,30 @@
     "official_url": "https://www.aicpa-cima.com",
     "public_pricing_url": null,
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": null,
     "audit_bundled": false,
     "renewal_uplift_low_pct": 0,
     "renewal_uplift_high_pct": 10,
-    "renewal_uplift_notes": "Independent licensed CPA firms specializing in automation-assisted SaaS audits (e.g., partner-network CPAs). Lowest cost and fastest turnaround; accepted by most SMB and mid-market buyers.",
+    "renewal_uplift_notes": "Independent licensed CPA firms specializing in automation-assisted SaaS audits (e.g., partner-network CPAs). Lowest cost and fastest turnaround: Reddit reports cite an ultra-lean $2.5k–$3k floor for 5-person SaaS (e.g., Advantage Partners), $5k–$6k for <10-person Type I, and $8k–$10k as the most common standalone Type II benchmark.",
     "pricing_bands": [
       {
         "headcount_min": 1,
         "headcount_max": 200,
         "scope": "soc2_type1",
         "annual_usd_low": 5000,
-        "annual_usd_high": 12000,
+        "annual_usd_high": 11000,
         "source_type": "community_range",
-        "source_notes": "Aggregated 2025–2026 founder and CPA directory ranges for boutique SOC 2 Type I attestation reports."
+        "source_notes": "Calibrated from Reddit r/soc2 firsthand report ($5,000–$6,000 for <10-person Type I with Drata) and CPA directory ranges for boutique SOC 2 Type I attestation reports."
       },
       {
         "headcount_min": 1,
         "headcount_max": 200,
         "scope": "soc2_type2",
-        "annual_usd_low": 10000,
-        "annual_usd_high": 22000,
+        "annual_usd_low": 8000,
+        "annual_usd_high": 18000,
         "source_type": "community_range",
-        "source_notes": "Aggregated 2025–2026 founder and CPA directory ranges for boutique SOC 2 Type II audits (3–12 month observation window)."
+        "source_notes": "Calibrated from Reddit r/soc2 industry benchmark ($8,000–$10,000 typical standalone audit) up to $18k for broader Trust Services Criteria scopes. Extreme budget floor quotes as low as $2,500–$3,000 have been reported for 5-person SaaS teams."
       }
     ]
   },
@@ -352,7 +352,7 @@
     "official_url": "https://www.aicpa-cima.com",
     "public_pricing_url": null,
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": null,
     "audit_bundled": false,
     "renewal_uplift_low_pct": 5,
@@ -386,7 +386,7 @@
     "official_url": "https://www.aicpa-cima.com",
     "public_pricing_url": null,
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": null,
     "audit_bundled": false,
     "renewal_uplift_low_pct": 5,
@@ -420,7 +420,7 @@
     "official_url": "https://owasp.org",
     "public_pricing_url": null,
     "pricing_transparency": "opaque_demo_only",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2026-12-10",
     "partner_program_url": null,
     "audit_bundled": false,
     "renewal_uplift_low_pct": 0,

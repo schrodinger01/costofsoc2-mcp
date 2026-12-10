@@ -1,7 +1,7 @@
 {
-  "last_verified_at": "2026-12-09",
+  "last_verified_at": "2026-12-10",
   "source_type": "community_range",
-  "source_notes": "Operational budgeting assumptions aggregated from 2025–2026 B2B SaaS engineering leader reports for SOC 2 readiness, observation windows, and cyber insurance.",
+  "source_notes": "Operational budgeting assumptions aggregated from 2025–2026 B2B SaaS engineering leader reports, Reddit r/soc2 threads, and Trustpilot reviews for SOC 2 readiness, negotiation spread, extra framework add-ons, observation windows, and cyber insurance.",
   "cloud_environment_multiplier": {
     "single": 1.0,
     "multi": 1.12,
@@ -11,6 +11,30 @@
     "3": 1.0,
     "6": 1.08,
     "12": 1.18
+  },
+  "quote_mode_multipliers": {
+    "negotiated_floor": {
+      "platform": { "low": 0.65, "high": 0.72 },
+      "bundled_platform": { "low": 0.85, "high": 0.90 },
+      "boutique_cpa": { "low": 0.40, "high": 0.70 },
+      "enterprise_cpa": { "low": 0.85, "high": 0.92 }
+    },
+    "initial_quote": {
+      "platform": { "low": 1.0, "high": 1.0 },
+      "bundled_platform": { "low": 1.0, "high": 1.0 },
+      "boutique_cpa": { "low": 1.0, "high": 1.0 },
+      "enterprise_cpa": { "low": 1.0, "high": 1.0 }
+    }
+  },
+  "addon_pricing_annual_usd": {
+    "extra_framework_per_item": {
+      "negotiated_floor": { "low": 2500, "high": 5000 },
+      "initial_quote": { "low": 5000, "high": 10000 }
+    },
+    "trust_center_module": {
+      "negotiated_floor": { "low": 2000, "high": 4000 },
+      "initial_quote": { "low": 2500, "high": 7500 }
+    }
   },
   "type1_then_type2_bundle_discount": 0.15,
   "cyber_insurance_annual_usd": {
