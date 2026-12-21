@@ -1,4 +1,6 @@
 # costofsoc2-mcp
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-schrodinger01-costofsoc2-mcp-4107673e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-schrodinger01-costofsoc2-mcp-4107673e)
+
 
 An open-source [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for deterministic **SOC 2 compliance cost estimation**, vendor pricing ranges (**Vanta, Drata, Delve, Sprinto, Secureframe, Thoropass**), **Negotiated Startup Floor vs. Initial List Quote** modeling, CPA auditor fee tiers, verified Reddit/Trustpilot community quote signals, and 2-year TCO comparisons.
 
